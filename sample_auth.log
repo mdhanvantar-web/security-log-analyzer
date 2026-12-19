@@ -1,0 +1,22 @@
+Dec 18 06:01:12 web-01 sshd[1201]: Failed password for invalid user admin from 203.0.113.45 port 51122 ssh2
+Dec 18 06:01:20 web-01 sshd[1202]: Failed password for invalid user admin from 203.0.113.45 port 51130 ssh2
+Dec 18 06:01:35 web-01 sshd[1203]: Failed password for invalid user test from 203.0.113.45 port 51144 ssh2
+Dec 18 06:01:48 web-01 sshd[1204]: Failed password for invalid user oracle from 203.0.113.45 port 51158 ssh2
+Dec 18 06:02:03 web-01 sshd[1205]: Failed password for invalid user postgres from 203.0.113.45 port 51170 ssh2
+Dec 18 06:02:18 web-01 sshd[1206]: Failed password for root from 203.0.113.45 port 51188 ssh2
+Dec 18 06:05:41 web-01 sshd[1210]: Failed password for monish from 198.51.100.23 port 40210 ssh2
+Dec 18 06:06:02 web-01 sshd[1211]: Accepted publickey for monish from 198.51.100.23 port 40222 ssh2: RSA SHA256:example
+Dec 18 07:10:01 web-01 sshd[1301]: Failed password for invalid user guest from 192.0.2.88 port 60310 ssh2
+Dec 18 07:10:44 web-01 sshd[1302]: Failed password for invalid user guest from 192.0.2.88 port 60322 ssh2
+Dec 18 07:22:18 web-01 sshd[1310]: Failed password for root from 203.0.113.77 port 49810 ssh2
+Dec 18 07:22:55 web-01 sshd[1311]: Failed password for root from 203.0.113.77 port 49822 ssh2
+Dec 18 07:23:10 web-01 sshd[1312]: Failed password for root from 203.0.113.77 port 49834 ssh2
+Dec 18 07:23:41 web-01 sshd[1313]: Failed password for root from 203.0.113.77 port 49848 ssh2
+Dec 18 07:24:02 web-01 sshd[1314]: Failed password for root from 203.0.113.77 port 49860 ssh2
+Dec 18 07:40:00 web-01 sshd[1401]: Accepted password for deploy from 198.51.100.10 port 39010 ssh2
+Dec 18 08:15:33 web-01 sshd[1501]: Failed password for invalid user ubnt from 192.0.2.200 port 34510 ssh2
+Dec 18 08:15:40 web-01 sshd[1502]: Failed password for invalid user support from 192.0.2.200 port 34512 ssh2
+Dec 18 08:16:01 web-01 sshd[1503]: Failed password for invalid user admin from 192.0.2.200 port 34522 ssh2
+Dec 18 08:16:19 web-01 sshd[1504]: Failed password for invalid user pi from 192.0.2.200 port 34530 ssh2
+Dec 18 08:16:44 web-01 sshd[1505]: Failed password for invalid user user from 192.0.2.200 port 34548 ssh2
+Dec 18 09:00:01 web-01 sshd[1601]: Accepted publickey for monish from 198.51.100.23 port 41010 ssh2: RSA SHA256:example
